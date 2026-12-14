@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse and sort our product collection.">
+  <title>Productly | Product collection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="products.css">
+</head>
+<body>
+  <main class="page-shell">
+    <div class="announcement"><span>✦</span> Curated finds, delivered to your everyday <span>✦</span></div>
+    <header class="site-header">
+      <a class="brand" href="product.html" aria-label="Productly home">
+        <span class="brand-mark">P</span>
+        <span>Productly</span>
+      </a>
+      <div class="header-actions">
+        <span class="header-note">Thoughtfully selected for you</span>
+        <a class="cart-button" href="cart.html" aria-label="Shopping cart">
+          <span class="cart-icon" aria-hidden="true">🛒</span>
+          Cart <span id="cart-count">0</span>
+        </a>
+      </div>
+    </header>
+
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">The everyday edit</p>
+      <h1 id="page-title">Find something <em>you'll love.</em></h1>
+      <p class="intro-copy">Explore a hand-picked collection of useful, beautiful things for every part of your day.</p>
+      <div class="intro-details">
+        <span><strong>100+</strong> curious finds</span>
+        <span><strong>4.8/5</strong> community rating</span>
+        <span><strong>Easy</strong> everyday shopping</span>
+      </div>
+    </section>
+
+    <nav class="filters" aria-label="Product filters">
+      <div class="filter-group">
+        <label for="search">Sort by price</label>
+        <select name="search" id="search" onchange="filterItems()">
+          <option value="">Featured products</option>
+          <option value="high-price">Highest price</option>
+          <option value="low-price">Lowest price</option>
+        </select>
+      </div>
+
+      <div class="filter-group category-filter">
+        <label for="category">Browse category</label>
+        <input type="search" id="category" list="category-list" placeholder="Search categories..." autocomplete="off">
+        <datalist id="category-list">
+          <option value="beauty"></option>
+          <option value="fragrances"></option>
+          <option value="furniture"></option>
+          <option value="groceries"></option>
+        </datalist>
+      </div>
+    </nav>
+
+    <div class="collection-heading">
+      <h2>Our collection</h2>
+      <span class="collection-line"></span>
+    </div>
+
+    <section id="outerBox" aria-live="polite"></section>
+  </main>
+
+  <script src="product.js"></script>
+</body>
+</html>
